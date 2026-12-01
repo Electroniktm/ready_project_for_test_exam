@@ -1,5 +1,7 @@
 # Проект по автоматизации тестирования сайта [Geoscan](https://www.geoscan.ru/ru)
 
+[![build](https://github.com/Electroniktm/ready_project_for_test_exam/actions/workflows/build.yml/badge.svg)](https://github.com/Electroniktm/ready_project_for_test_exam/actions/workflows/build.yml)
+
 <div align="center">
   <a href="https://www.geoscan.ru/ru"><img src="images/geoscan-logo.svg" alt="ГК «Геоскан»"></a>
 </div>
