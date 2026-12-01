@@ -33,10 +33,6 @@ Thumbs.db
 # Logs
 *.log
 
-# Gradle wrapper (not committed)
-gradlew
-gradlew.bat
-gradle/wrapper/
 
 # Allure report generated in the workspace by Jenkins
 allure-report/
